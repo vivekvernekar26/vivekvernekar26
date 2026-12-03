@@ -98,7 +98,7 @@ export const vivek = {
 
 <div align="center">
   <a href="https://github.com/vivekvernekar26">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vivekvernekar26&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&include_all_commits=true&cache_seconds=86400" alt="GitHub Stats" />
+    <img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=vivekvernekar26&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&include_all_commits=true" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/vivekvernekar26">
     <img width="49%" src="https://streak-stats.demolab.com/?user=vivekvernekar26&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
@@ -107,18 +107,14 @@ export const vivek = {
 
 <br>
 
-<table width="100%">
-  <tr>
-    <td width="38%" valign="middle" align="center">
-      <a href="https://github.com/vivekvernekar26">
-        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekvernekar26&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&bg_color=0D1117&size_weight=0.5&count_weight=0.5&cache_seconds=86400" alt="Top Languages" />
-      </a>
-    </td>
-    <td width="62%" valign="middle" align="center">
-      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vivekvernekar26&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" alt="Contribution Graph" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/vivekvernekar26">
+    <img width="38%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=vivekvernekar26&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117" alt="Top Languages" />
+  </a>
+  <a href="https://github.com/vivekvernekar26">
+    <img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivekvernekar26&theme=github_dark" alt="Contribution Summary" />
+  </a>
+</div>
 
 <br>
 
