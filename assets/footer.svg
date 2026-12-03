@@ -1,15 +1,24 @@
-<svg width="900" height="58" viewBox="0 0 900 58" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bottomGlow" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
-      <stop offset="30%" stop-color="#38BDF8" />
-      <stop offset="70%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
-    </linearGradient>
-  </defs>
-  <rect x="1" y="1" width="898" height="56" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1.2" />
-  <rect x="1" y="55" width="898" height="2" rx="1" fill="url(#bottomGlow)" />
-  <text x="450" y="34" text-anchor="middle" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-style="italic">
-    "Code is like humor. When you have to explain it, it's bad." — <tspan fill="#E2E8F0" font-style="normal" font-weight="600">Cory House</tspan>
+<svg width="900" height="44" viewBox="0 0 900 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1" y="1" width="898" height="42" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1.2" />
+
+  <!-- Mode Pill -->
+  <rect x="10" y="9" width="68" height="26" rx="5" fill="#238636" />
+  <text x="44" y="26" text-anchor="middle" fill="#FFFFFF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">
+    NORMAL
+  </text>
+
+  <!-- Branch -->
+  <text x="94" y="26" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    git:(main)
+  </text>
+
+  <!-- Quote -->
+  <text x="515" y="26" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    // "Code is like humor. When you have to explain it, it's bad." — <tspan fill="#C9D1D9">Cory House</tspan>
+  </text>
+
+  <!-- Encoding -->
+  <text x="878" y="26" text-anchor="end" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    UTF-8
   </text>
 </svg>
