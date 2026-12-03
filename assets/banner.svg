@@ -1,0 +1,66 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#131722" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7AA2F7" stop-opacity="0" />
+      <stop offset="30%" stop-color="#7AA2F7" />
+      <stop offset="70%" stop-color="#BB9AF7" />
+      <stop offset="100%" stop-color="#7DCFFF" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#bgGrad)" stroke="#30363D" stroke-width="1.5" />
+  <rect x="2" y="2" width="896" height="216" rx="13" fill="url(#dotGrid)" />
+
+  <!-- Top Accent Hairline -->
+  <rect x="1" y="1" width="898" height="2" rx="1" fill="url(#accentLine)" />
+
+  <!-- Window Controls & Path -->
+  <circle cx="32" cy="28" r="5.5" fill="#F7768E" opacity="0.85" />
+  <circle cx="52" cy="28" r="5.5" fill="#E0AF68" opacity="0.85" />
+  <circle cx="72" cy="28" r="5.5" fill="#9ECE6A" opacity="0.85" />
+  <text x="96" y="32" fill="#565F89" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.4">
+    ~/vivekvernekar26/README.md
+  </text>
+
+  <!-- Status Pill -->
+  <rect x="708" y="17" width="164" height="22" rx="11" fill="#1A1B26" stroke="#292E42" stroke-width="1" />
+  <circle cx="723" cy="28" r="3.5" fill="#9ECE6A" />
+  <text x="734" y="32" fill="#A9B1D6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    open to collaborate
+  </text>
+
+  <!-- Main Title -->
+  <text x="48" y="106" fill="#C0CAF5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5">
+    Vivek Vernekar S
+  </text>
+
+  <!-- Subtitle / Role -->
+  <text x="48" y="140" fill="#7AA2F7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="500">
+    Full-Stack Developer  ·  Open Source Contributor  ·  India
+  </text>
+
+  <!-- Minimalist Prompt Line -->
+  <text x="48" y="178" fill="#565F89" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    <tspan fill="#9ECE6A">$</tspan>
+    <tspan fill="#7DCFFF"> stack</tspan>
+    <tspan fill="#565F89"> --primary </tspan>
+    <tspan fill="#A9B1D6">"React · Django · Firebase · MySQL"</tspan>
+  </text>
+
+  <!-- Subtle Right-Side Geometric Accent -->
+  <g opacity="0.22">
+    <rect x="740" y="76" width="120" height="106" rx="8" stroke="#7AA2F7" stroke-width="1" stroke-dasharray="4 4" />
+    <line x1="756" y1="100" x2="844" y2="100" stroke="#BB9AF7" stroke-width="2" stroke-linecap="round" />
+    <line x1="756" y1="118" x2="824" y2="118" stroke="#7AA2F7" stroke-width="2" stroke-linecap="round" />
+    <line x1="756" y1="136" x2="836" y2="136" stroke="#7DCFFF" stroke-width="2" stroke-linecap="round" />
+    <line x1="756" y1="154" x2="808" y2="154" stroke="#9ECE6A" stroke-width="2" stroke-linecap="round" />
+  </g>
+</svg>
