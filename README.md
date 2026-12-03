@@ -6,82 +6,95 @@
 
 <div align="center">
   <a href="https://vivekvernekar26.github.io/vivekvernekar_portfolio/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-1A1B26?style=for-the-badge&logo=googlechrome&logoColor=7AA2F7" height="30" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" height="30" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/vivek-vernekar-s-787787266/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-1A1B26?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" height="30" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8" height="30" alt="LinkedIn" />
   </a>
   <a href="mailto:vivekvernekar02@gmail.com" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Email-1A1B26?style=for-the-badge&logo=gmail&logoColor=F7768E" height="30" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=F87171" height="30" alt="Email" />
   </a>
   <a href="https://github.com/vivekvernekar26" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-1A1B26?style=for-the-badge&logo=github&logoColor=C0CAF5" height="30" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=F8FAFC" height="30" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=vivekvernekar26&label=Views&color=7AA2F7&labelColor=1A1B26&style=for-the-badge" height="30" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=vivekvernekar26&label=Views&color=38BDF8&labelColor=161B22&style=for-the-badge" height="30" alt="Profile Views" />
 </div>
 
----
+<br>
 
-### `01` · About
-
-I'm an undergraduate full-stack developer based in India, focused on building clean, scalable web applications and contributing to open source. Currently diving deeper into **React**, **Next.js**, and **cloud technologies**.
+<!-- BENTO ROW 1: ABOUT & SPEC -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>About Me</h3>
+      <p>
+        Undergraduate <strong>Full-Stack Developer</strong> from India focused on building clean, scalable web applications and contributing to open-source software.
+      </p>
+      <ul>
+        <li><strong>Learning:</strong> React.js, Next.js &amp; Cloud Technologies</li>
+        <li><strong>Collaborating:</strong> Open Source Projects &amp; Web Apps</li>
+        <li><strong>Milestone:</strong> Hacktoberfest 2025 Contributor</li>
+        <li><strong>Contact:</strong> <a href="mailto:vivekvernekar02@gmail.com">vivekvernekar02@gmail.com</a></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Developer Spec</h3>
 
 ```ts
-const vivek = {
+export const vivek = {
   role: "Full-Stack Developer",
+  location: "India",
   education: "Undergraduate Student",
-  focus: ["Scalable Web Apps", "Open Source"],
-  learning: ["React.js", "Next.js", "Cloud Technologies"],
-  reachMe: "vivekvernekar02@gmail.com",
-  funFact: "I can center a div... most of the time."
+  focus: ["Web Apps", "Open Source"],
+  stack: ["React", "Django", "Firebase"],
+  funFact: "Can center a div... mostly."
 };
 ```
 
----
+  </td>
+  </tr>
+</table>
 
-### `02` · Tech Stack
+<br>
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <strong>Frontend</strong><br><br>
-        <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,vite&perline=6&theme=dark" alt="Frontend Stack" />
-      </td>
-      <td align="center" width="50%">
-        <strong>Backend</strong><br><br>
-        <img src="https://skillicons.dev/icons?i=python,java,django,nodejs&perline=4&theme=dark" alt="Backend Stack" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <strong>Database &amp; Cloud</strong><br><br>
-        <img src="https://skillicons.dev/icons?i=mysql,firebase&perline=4&theme=dark" alt="Database and Cloud" />
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="46" alt="SQL Server" />
-      </td>
-      <td align="center" width="50%">
-        <strong>Tools &amp; Environment</strong><br><br>
-        <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&perline=4&theme=dark" alt="Tools and Platforms" />
-      </td>
-    </tr>
-  </table>
-</div>
+<!-- BENTO ROW 2: TECH STACK & ACHIEVEMENTS -->
+<table width="100%">
+  <tr>
+    <td width="55%" valign="top">
+      <h3>Tech Stack</h3>
+      <p>
+        <strong>Frontend</strong><br>
+        <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,vite&perline=6&theme=dark" height="42" alt="Frontend Stack" />
+      </p>
+      <p>
+        <strong>Backend</strong><br>
+        <img src="https://skillicons.dev/icons?i=python,java,django,nodejs&perline=4&theme=dark" height="42" alt="Backend Stack" />
+      </p>
+      <p>
+        <strong>Database &amp; Cloud</strong><br>
+        <img src="https://skillicons.dev/icons?i=mysql,firebase&perline=4&theme=dark" height="42" alt="Database and Cloud" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="42" alt="SQL Server" />
+      </p>
+      <p>
+        <strong>Tools &amp; Environment</strong><br>
+        <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&perline=4&theme=dark" height="42" alt="Tools and Platforms" />
+      </p>
+    </td>
+    <td width="45%" valign="middle" align="center">
+      <h3>Achievements</h3>
+      <a href="https://www.holopin.io/hacktoberfest2025/userbadge/cmhm112lo0036l504l6zyw3xq" target="_blank" rel="noopener noreferrer">
+        <img src="./assets/achive.png" alt="Hacktoberfest 2025 Holopin Badge" width="100%" />
+      </a>
+      <br><br>
+      <sub><b>Hacktoberfest 2025</b> · Participant &amp; Open Source Contributor</sub>
+    </td>
+  </tr>
+</table>
 
----
+<br>
 
-### `03` · Achievements
-
-<div align="center">
-  <a href="https://www.holopin.io/hacktoberfest2025/userbadge/cmhm112lo0036l504l6zyw3xq" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/achive.png" alt="Hacktoberfest 2025 Holopin Badge" width="580" />
-  </a>
-  <br>
-  <sub><b>Hacktoberfest 2025</b> — Participant &amp; Open Source Contributor</sub>
-</div>
-
----
-
-### `04` · GitHub Activity
+<!-- BENTO ROW 3: GITHUB ANALYTICS -->
+<h3>GitHub Analytics</h3>
 
 <div align="center">
   <a href="https://github.com/vivekvernekar26">
@@ -94,20 +107,21 @@ const vivek = {
 
 <br>
 
-<div align="center">
-  <a href="https://github.com/vivekvernekar26">
-    <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekvernekar26&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&bg_color=0D1117&size_weight=0.5&count_weight=0.5&cache_seconds=86400" alt="Top Languages" />
-  </a>
-</div>
+<table width="100%">
+  <tr>
+    <td width="38%" valign="middle" align="center">
+      <a href="https://github.com/vivekvernekar26">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekvernekar26&layout=compact&theme=tokyonight&hide_border=true&langs_count=10&bg_color=0D1117&size_weight=0.5&count_weight=0.5&cache_seconds=86400" alt="Top Languages" />
+      </a>
+    </td>
+    <td width="62%" valign="middle" align="center">
+      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vivekvernekar26&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" alt="Contribution Graph" />
+    </td>
+  </tr>
+</table>
 
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekvernekar26&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" alt="Contribution Graph" width="100%" />
-</div>
-
----
-
-<div align="center">
-  <sub><i>"Code is like humor. When you have to explain it, it's bad."</i> — Cory House</sub>
+  <img src="./assets/footer.svg" alt="Cory House Quote" width="100%" />
 </div>

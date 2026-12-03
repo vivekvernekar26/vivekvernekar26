@@ -1,66 +1,98 @@
-<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D1117" />
-      <stop offset="100%" stop-color="#131722" />
+      <stop offset="65%" stop-color="#111622" />
+      <stop offset="100%" stop-color="#151B2B" />
     </linearGradient>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#7AA2F7" stop-opacity="0" />
-      <stop offset="30%" stop-color="#7AA2F7" />
-      <stop offset="70%" stop-color="#BB9AF7" />
-      <stop offset="100%" stop-color="#7DCFFF" stop-opacity="0" />
+    <linearGradient id="topGlow" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38BDF8" />
+      <stop offset="65%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
     </linearGradient>
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#30363D" opacity="0.55" />
+    <linearGradient id="badgeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.18" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E2636" stroke-width="0.8" />
     </pattern>
   </defs>
 
-  <!-- Main Card -->
-  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#bgGrad)" stroke="#30363D" stroke-width="1.5" />
-  <rect x="2" y="2" width="896" height="216" rx="13" fill="url(#dotGrid)" />
+  <!-- Base Card -->
+  <rect x="1" y="1" width="898" height="238" rx="16" fill="url(#cardBg)" stroke="#30363D" stroke-width="1.5" />
+  <rect x="2" y="2" width="896" height="236" rx="15" fill="url(#grid)" opacity="0.65" />
 
-  <!-- Top Accent Hairline -->
-  <rect x="1" y="1" width="898" height="2" rx="1" fill="url(#accentLine)" />
+  <!-- Top Accent Line -->
+  <rect x="1" y="1" width="898" height="2.5" rx="1.25" fill="url(#topGlow)" />
 
-  <!-- Window Controls & Path -->
-  <circle cx="32" cy="28" r="5.5" fill="#F7768E" opacity="0.85" />
-  <circle cx="52" cy="28" r="5.5" fill="#E0AF68" opacity="0.85" />
-  <circle cx="72" cy="28" r="5.5" fill="#9ECE6A" opacity="0.85" />
-  <text x="96" y="32" fill="#565F89" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.4">
-    ~/vivekvernekar26/README.md
+  <!-- Left Panel: Identity -->
+  <!-- Role Tag -->
+  <rect x="44" y="34" width="186" height="24" rx="12" fill="url(#badgeGrad)" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" />
+  <circle cx="58" cy="46" r="3.5" fill="#34D399" />
+  <text x="69" y="50" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.8">
+    FULL-STACK DEVELOPER
   </text>
 
-  <!-- Status Pill -->
-  <rect x="708" y="17" width="164" height="22" rx="11" fill="#1A1B26" stroke="#292E42" stroke-width="1" />
-  <circle cx="723" cy="28" r="3.5" fill="#9ECE6A" />
-  <text x="734" y="32" fill="#A9B1D6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
-    open to collaborate
-  </text>
-
-  <!-- Main Title -->
-  <text x="48" y="106" fill="#C0CAF5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.5">
+  <!-- Name -->
+  <text x="44" y="106" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">
     Vivek Vernekar S
   </text>
 
-  <!-- Subtitle / Role -->
-  <text x="48" y="140" fill="#7AA2F7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="500">
-    Full-Stack Developer  ·  Open Source Contributor  ·  India
+  <!-- Tagline -->
+  <text x="44" y="140" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400">
+    Building scalable web applications &amp; contributing to open source.
   </text>
 
-  <!-- Minimalist Prompt Line -->
-  <text x="48" y="178" fill="#565F89" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
-    <tspan fill="#9ECE6A">$</tspan>
-    <tspan fill="#7DCFFF"> stack</tspan>
-    <tspan fill="#565F89"> --primary </tspan>
-    <tspan fill="#A9B1D6">"React · Django · Firebase · MySQL"</tspan>
+  <!-- Metadata Row -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <rect x="44" y="168" width="84" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="56" y="185" fill="#38BDF8">India</text>
+
+    <rect x="138" y="168" width="132" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="150" y="185" fill="#A78BFA">React · Next.js</text>
+
+    <rect x="280" y="168" width="144" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="292" y="185" fill="#34D399">Django · Firebase</text>
+  </g>
+
+  <!-- Right Panel: Architectural Stack Card -->
+  <rect x="576" y="30" width="280" height="180" rx="12" fill="#0D1117" fill-opacity="0.85" stroke="#30363D" stroke-width="1.2" />
+  <line x1="576" y1="62" x2="856" y2="62" stroke="#21262D" stroke-width="1" />
+
+  <!-- Mini Window Header -->
+  <circle cx="596" cy="46" r="4" fill="#F87171" opacity="0.85" />
+  <circle cx="610" cy="46" r="4" fill="#FBBF24" opacity="0.85" />
+  <circle cx="624" cy="46" r="4" fill="#34D399" opacity="0.85" />
+  <text x="642" y="50" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    architecture.spec
   </text>
 
-  <!-- Subtle Right-Side Geometric Accent -->
-  <g opacity="0.22">
-    <rect x="740" y="76" width="120" height="106" rx="8" stroke="#7AA2F7" stroke-width="1" stroke-dasharray="4 4" />
-    <line x1="756" y1="100" x2="844" y2="100" stroke="#BB9AF7" stroke-width="2" stroke-linecap="round" />
-    <line x1="756" y1="118" x2="824" y2="118" stroke="#7AA2F7" stroke-width="2" stroke-linecap="round" />
-    <line x1="756" y1="136" x2="836" y2="136" stroke="#7DCFFF" stroke-width="2" stroke-linecap="round" />
-    <line x1="756" y1="154" x2="808" y2="154" stroke="#9ECE6A" stroke-width="2" stroke-linecap="round" />
+  <!-- Architecture Nodes -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    <!-- Client Layer -->
+    <rect x="596" y="78" width="240" height="30" rx="6" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.45" />
+    <circle cx="612" cy="93" r="3" fill="#38BDF8" />
+    <text x="624" y="97" fill="#E2E8F0">UI</text>
+    <text x="684" y="97" fill="#94A3B8">React · Vite · CSS</text>
+
+    <!-- Connector -->
+    <line x1="716" y1="108" x2="716" y2="120" stroke="#30363D" stroke-width="1.5" />
+
+    <!-- API Layer -->
+    <rect x="596" y="120" width="240" height="30" rx="6" fill="#161B22" stroke="#818CF8" stroke-opacity="0.45" />
+    <circle cx="612" cy="135" r="3" fill="#818CF8" />
+    <text x="624" y="139" fill="#E2E8F0">API</text>
+    <text x="684" y="139" fill="#94A3B8">Django · Node.js</text>
+
+    <!-- Connector -->
+    <line x1="716" y1="150" x2="716" y2="162" stroke="#30363D" stroke-width="1.5" />
+
+    <!-- Data Layer -->
+    <rect x="596" y="162" width="240" height="30" rx="6" fill="#161B22" stroke="#34D399" stroke-opacity="0.45" />
+    <circle cx="612" cy="177" r="3" fill="#34D399" />
+    <text x="624" y="181" fill="#E2E8F0">DATA</text>
+    <text x="684" y="181" fill="#94A3B8">MySQL · Firebase</text>
   </g>
 </svg>
