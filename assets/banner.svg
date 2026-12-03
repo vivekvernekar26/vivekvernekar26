@@ -49,20 +49,23 @@
     Vivek Vernekar S
   </text>
 
-  <text x="36" y="154" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
-    <tspan fill="#BC8CFF">const</tspan> <tspan fill="#79C0FF">role</tspan> <tspan fill="#8B949E">=</tspan> <tspan fill="#A5D6FF">"Full-Stack Developer &amp; Open Source Contributor"</tspan><tspan fill="#8B949E">;</tspan>
+  <text x="36" y="154" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <tspan fill="#BC8CFF">const</tspan> <tspan fill="#79C0FF">role</tspan> <tspan fill="#8B949E">=</tspan> <tspan fill="#A5D6FF">"Full-Stack &amp; Agentic AI Developer"</tspan><tspan fill="#8B949E">;</tspan>
   </text>
 
   <!-- Terminal Tags -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
-    <rect x="36" y="178" width="76" height="26" rx="6" fill="#161B22" stroke="#30363D" />
-    <text x="51" y="195" fill="#3FB950">India</text>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
+    <rect x="36" y="178" width="66" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="50" y="195" fill="#3FB950">India</text>
 
-    <rect x="122" y="178" width="136" height="26" rx="6" fill="#161B22" stroke="#30363D" />
-    <text x="135" y="195" fill="#58A6FF">React · Next.js</text>
+    <rect x="110" y="178" width="104" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="124" y="195" fill="#BC8CFF">Agentic AI</text>
 
-    <rect x="268" y="178" width="150" height="26" rx="6" fill="#161B22" stroke="#30363D" />
-    <text x="281" y="195" fill="#FFA657">Django · Firebase</text>
+    <rect x="222" y="178" width="132" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="234" y="195" fill="#58A6FF">React · Next.js</text>
+
+    <rect x="362" y="178" width="144" height="26" rx="6" fill="#161B22" stroke="#30363D" />
+    <text x="374" y="195" fill="#FFA657">Django · Firebase</text>
   </g>
 
   <!-- Right Panel: Code Editor Snippet -->
@@ -91,10 +94,10 @@
       <tspan fill="#C9D1D9">  backend:</tspan>  <tspan fill="#A5D6FF">["Django", "Node"]</tspan><tspan fill="#8B949E">,</tspan>
     </text>
     <text x="576" y="148">
-      <tspan fill="#C9D1D9">  database:</tspan> <tspan fill="#A5D6FF">["MySQL", "Firebase"]</tspan><tspan fill="#8B949E">,</tspan>
+      <tspan fill="#C9D1D9">  aiAgents:</tspan> <tspan fill="#A5D6FF">["Agentic AI", "Tools"]</tspan><tspan fill="#8B949E">,</tspan>
     </text>
     <text x="576" y="170">
-      <tspan fill="#C9D1D9">  openSrc:</tspan>  <tspan fill="#79C0FF">true</tspan>
+      <tspan fill="#C9D1D9">  database:</tspan> <tspan fill="#A5D6FF">["MySQL", "Firebase"]</tspan>
     </text>
     <text x="576" y="192">
       <tspan fill="#8B949E">};</tspan>

@@ -28,11 +28,12 @@
     <td width="50%" valign="top">
       <h3><code>// 01. about</code></h3>
       <p>
-        Undergraduate <strong>Full-Stack Developer</strong> from India focused on building clean, scalable web applications and contributing to open-source software.
+        Undergraduate <strong>Full-Stack &amp; Agentic AI Developer</strong> from India focused on building scalable web applications, autonomous AI agents, and open-source software.
       </p>
       <ul>
+        <li><code>building</code> — Agentic AI workflows &amp; multi-agent systems</li>
         <li><code>learning</code> — React.js, Next.js &amp; Cloud Technologies</li>
-        <li><code>collab</code> — Open Source Projects &amp; Web Apps</li>
+        <li><code>collab</code> — Open Source Projects, AI Agents &amp; Web Apps</li>
         <li><code>badge</code> — Hacktoberfest 2025 Contributor</li>
         <li><code>email</code> — <a href="mailto:vivekvernekar02@gmail.com">vivekvernekar02@gmail.com</a></li>
       </ul>
@@ -42,10 +43,10 @@
 
 ```ts
 export const vivek = {
-  role: "Full-Stack Developer",
+  role: "Full-Stack & Agentic AI Dev",
   location: "India",
   education: "Undergraduate Student",
-  focus: ["Web Apps", "Open Source"],
+  focus: ["Web Apps", "Agentic AI", "Agents"],
   stack: ["React", "Django", "Firebase"],
   funFact: "Can center a div... mostly."
 };
@@ -62,6 +63,12 @@ export const vivek = {
   <tr>
     <td width="55%" valign="top">
       <h3><code>// 03. tech-stack</code></h3>
+      <p>
+        <code>ai &amp; agents</code><br>
+        <img src="https://img.shields.io/badge/Agentic_AI-161B22?style=for-the-badge&logo=openai&logoColor=BC8CFF" height="30" alt="Agentic AI" />
+        <img src="https://img.shields.io/badge/AI_Agents-161B22?style=for-the-badge&logo=probot&logoColor=3FB950" height="30" alt="AI Agents" />
+        <img src="https://img.shields.io/badge/LLM_Workflows-161B22?style=for-the-badge&logo=langchain&logoColor=58A6FF" height="30" alt="LLM Workflows" />
+      </p>
       <p>
         <code>frontend</code><br>
         <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap,vite&perline=6&theme=dark" height="42" alt="Frontend Stack" />
