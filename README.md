@@ -22,6 +22,30 @@
 
 <br>
 
+<!-- INTERACTIVE AGENT BOT -->
+<div align="center">
+  <img src="./assets/agent-bot.svg" alt="Vivek's Interactive Agent Bot" width="100%" />
+</div>
+
+<details>
+  <summary><code>🤖 agent@vivek:~$</code> <b>Open Interactive Agent Console</b> (click to expand)</summary>
+
+```bash
+$ vivek-agent --capabilities
+> [1] Full-Stack Web Apps   -> React, Next.js, Django, Node.js, Firebase
+> [2] Agentic AI Systems    -> Autonomous Agents, Tool Calling, Multi-Agent Workflows
+> [3] Open Source           -> Hacktoberfest 2025 Contributor & Collaborator
+
+$ vivek-agent --connect
+```
+  - **Explore Portfolio:** [vivekvernekar26.github.io/vivekvernekar_portfolio](https://vivekvernekar26.github.io/vivekvernekar_portfolio/)
+  - **Collaborate on GitHub:** [github.com/vivekvernekar26](https://github.com/vivekvernekar26)
+  - **Send a Message:** [vivekvernekar02@gmail.com](mailto:vivekvernekar02@gmail.com)
+
+</details>
+
+<br>
+
 <!-- BENTO ROW 1: ABOUT & SPEC -->
 <table width="100%">
   <tr>

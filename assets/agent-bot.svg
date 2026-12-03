@@ -1,0 +1,126 @@
+<svg width="900" height="180" viewBox="0 0 900 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="botCardBg" x1="0" y1="0" x2="900" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#131922" />
+    </linearGradient>
+    <linearGradient id="visorGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3FB950" />
+      <stop offset="100%" stop-color="#58A6FF" />
+    </linearGradient>
+    <style>
+      @keyframes floatBot {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes blinkEyes {
+        0%, 44%, 48%, 100% { transform: scaleY(1); }
+        46% { transform: scaleY(0.12); }
+      }
+      @keyframes pulseNode {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      .bot-group {
+        animation: floatBot 3.6s ease-in-out infinite;
+        transform-origin: 110px 92px;
+      }
+      .bot-eyes {
+        animation: blinkEyes 4.5s ease-in-out infinite;
+        transform-origin: 110px 88px;
+      }
+      .pulse-dot {
+        animation: pulseNode 1.8s ease-in-out infinite;
+      }
+      .cursor {
+        animation: cursorBlink 1s step-end infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="898" height="178" rx="12" fill="url(#botCardBg)" stroke="#30363D" stroke-width="1.5" />
+
+  <!-- Left Divider -->
+  <line x1="218" y1="16" x2="218" y2="164" stroke="#21262D" stroke-width="1.2" />
+
+  <!-- Animated Agent Bot Mascot -->
+  <g class="bot-group">
+    <!-- Antenna -->
+    <line x1="110" y1="30" x2="110" y2="46" stroke="#58A6FF" stroke-width="2.5" stroke-linecap="round" />
+    <circle cx="110" cy="26" r="5" fill="#3FB950" class="pulse-dot" />
+
+    <!-- Ears / Side Sensors -->
+    <rect x="52" y="76" width="10" height="24" rx="4" fill="#21262D" stroke="#58A6FF" stroke-width="1.2" />
+    <rect x="158" y="76" width="10" height="24" rx="4" fill="#21262D" stroke="#58A6FF" stroke-width="1.2" />
+
+    <!-- Bot Head -->
+    <rect x="64" y="48" width="92" height="76" rx="18" fill="#161B22" stroke="#30363D" stroke-width="2" />
+
+    <!-- Visor Screen -->
+    <rect x="75" y="62" width="70" height="40" rx="10" fill="#0D1117" stroke="url(#visorGrad)" stroke-width="1.5" />
+
+    <!-- Blinking Eyes -->
+    <g class="bot-eyes">
+      <rect x="89" y="75" width="12" height="14" rx="4" fill="#58A6FF" />
+      <rect x="119" y="75" width="12" height="14" rx="4" fill="#3FB950" />
+    </g>
+
+    <!-- Mouth / Voice Waveform -->
+    <line x1="94" y1="112" x2="126" y2="112" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" opacity="0.7" />
+
+    <!-- Bot Shoulders / Base -->
+    <path d="M 80 132 C 80 124, 140 124, 140 132 L 146 146 L 74 146 Z" fill="#161B22" stroke="#30363D" stroke-width="1.5" />
+    <circle cx="110" cy="138" r="3.5" fill="#3FB950" class="pulse-dot" />
+  </g>
+
+  <!-- Bot Label -->
+  <text x="110" y="164" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
+    vivek-agent · v2.6
+  </text>
+
+  <!-- Right Panel: Agent Runtime Console -->
+  <rect x="240" y="18" width="638" height="144" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1" />
+  <line x1="240" y1="44" x2="878" y2="44" stroke="#21262D" stroke-width="1" />
+
+  <!-- Console Header -->
+  <circle cx="258" cy="31" r="4" fill="#3FB950" class="pulse-dot" />
+  <text x="270" y="35" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    agent-runtime://interactive-loop
+  </text>
+  <text x="862" y="35" text-anchor="end" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    ● ONLINE
+  </text>
+
+  <!-- Agent Steps -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <text x="256" y="68">
+      <tspan fill="#8B949E">[USER]</tspan>
+      <tspan fill="#58A6FF">  &gt; </tspan>
+      <tspan fill="#F0F6FC">Build scalable web apps &amp; autonomous AI agents</tspan>
+    </text>
+
+    <text x="256" y="92">
+      <tspan fill="#BC8CFF">[PLAN]</tspan>
+      <tspan fill="#8B949E">  :: </tspan>
+      <tspan fill="#C9D1D9">React UI + Django/Node API + Tool-Calling Workflows</tspan>
+    </text>
+
+    <text x="256" y="116">
+      <tspan fill="#3FB950">[EXEC]</tspan>
+      <tspan fill="#8B949E">  :: </tspan>
+      <tspan fill="#A5D6FF">Orchestrating multi-agent tasks &amp; open-source PRs</tspan>
+    </text>
+
+    <text x="256" y="142">
+      <tspan fill="#FFA657">[READY]</tspan>
+      <tspan fill="#8B949E"> &gt; </tspan>
+      <tspan fill="#C9D1D9">Open the interactive console below to connect</tspan>
+      <tspan fill="#3FB950" class="cursor"> ▊</tspan>
+    </text>
+  </g>
+</svg>
